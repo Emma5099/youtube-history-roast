@@ -1,0 +1,8 @@
+services:
+  youtube-wrap:
+    build: .
+    ports:
+      - "5052:5052"
+    restart: unless-stopped
+    environment:
+      - PORT=5052
